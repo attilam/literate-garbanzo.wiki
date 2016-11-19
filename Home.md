@@ -1,3 +1,3 @@
 Welcome to the literate-garbanzo wiki!
 
-[[Some Docs|some-docs]](Some Docs) for ya.
+[[Some Docs|some-docs]] for ya.
